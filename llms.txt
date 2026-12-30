@@ -1,0 +1,22 @@
+# Sakshi Mathur
+
+> Senior Marketing Manager at ProductSquads with 13+ years of experience in go-to-market, demand generation, and SEO. Focused on enterprise AI and agentic AI. Author of the weekly LinkedIn newsletter Grow Without Headcount.
+
+## Pages
+
+- [Sakshi Mathur](https://sakshi-mathur.com/): Sakshi Mathur is a Senior Marketing Manager with 13+ years of experience. See AI projects, career history, and plain English guides to AI at work.
+- [AI Projects by Sakshi Mathur](https://sakshi-mathur.com/work/): Practical AI projects by Sakshi Mathur. Each one explains the problem, what the AI does, where a person steps in, and the honest result so far.
+- [US English Editor: An AI Skill](https://sakshi-mathur.com/work/us-english-editor/): How Sakshi Mathur uses an AI skill to find British and Indian English in drafts, suggest American wording, and keep a person in charge of the final text.
+- [Podcast Video Builder With AI](https://sakshi-mathur.com/work/podcast-video-builder/): How Sakshi Mathur turns a voice recording and one photo into a captioned podcast video, using Python, speech-to-text, and human review.
+- [Blog by Sakshi Mathur](https://sakshi-mathur.com/blog/): Short, plain guides to putting AI to work, by Sakshi Mathur. Topics include AI agents, AI strategy, and growing without growing headcount.
+- [About Sakshi Mathur](https://sakshi-mathur.com/about/): Meet Sakshi Mathur: 13+ years in go-to-market, demand generation, and SEO, now focused on enterprise AI. See career history, courses, and certificates.
+- [Contact Sakshi Mathur](https://sakshi-mathur.com/contact/): Contact Sakshi Mathur on LinkedIn about AI at work, speaking, writing, or podcasts. A short message is all you need to send.
+- [First AI Agent for Marketing Teams: 5 Questions to Ask](https://sakshi-mathur.com/blog/first-ai-agent-for-marketing-teams/): Which marketing task should an AI agent do first? Use these five questions to choose a job that repeats, is easy to check, and is safe to get wrong.
+- [AI agents: Articles by Sakshi Mathur](https://sakshi-mathur.com/blog/topics/ai-agents/): Articles by Sakshi Mathur about AI agents, written in plain English for busy leaders who want practical next steps.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/sakshi-mathur-ai)
+- [X](https://x.com/Sakshi_Mathur_)
+- [GitHub](https://github.com/SakshiMathur1)
+- [Newsletter](https://www.linkedin.com/newsletters/7539734258752475137/)
