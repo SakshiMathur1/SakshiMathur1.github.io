@@ -37,6 +37,32 @@ function run(){busy=0;
 }
 function soon(){if(!busy){busy=1;requestAnimationFrame(run)}}
 addEventListener('scroll',soon,{passive:true});addEventListener('resize',soon);run();
+// hero headlines change every 4 seconds; they wait under the mouse or keyboard, and stop once a visitor picks one
+var hero=d.querySelector('.hero'),dots=all('.hero .dots input'),hold=0,auto;
+if(dots.length>1&&!still){
+  auto=setInterval(function(){
+    if(hold||d.hidden||scrollY>innerHeight*.6||hero.querySelector(':focus-visible'))return;
+    var i=dots.findIndex(function(x){return x.checked});dots[(i+1)%dots.length].checked=true;
+  },4000);
+  all('.hero .btn,.hero .dots').forEach(function(x){x.addEventListener('mouseenter',function(){hold=1});x.addEventListener('mouseleave',function(){hold=0})});
+  dots.forEach(function(x){x.addEventListener('change',function(){clearInterval(auto)})});
+}
+// LinkedIn posts: Back and Next, plus one slow step every 5 seconds until a visitor takes over
+var track=d.querySelector('.track');
+if(track){
+  var seen=0,over=0,roll,goal=0,last=0,step=function(n){
+    var wide=track.children[1].offsetLeft-track.children[0].offsetLeft,end=Math.ceil((track.scrollWidth-track.clientWidth)/wide-.05),now=Date.now();
+    if(now-last>900)goal=Math.round(track.scrollLeft/wide+(track.scrollLeft>track.scrollWidth-track.clientWidth-4?.49:0));last=now;goal+=n;if(goal>end)goal=0;if(goal<0)goal=end;
+    track.scrollTo({left:goal*wide,behavior:still?'auto':'smooth'});
+  },stop=function(){clearInterval(roll)};
+  all('.step').forEach(function(b){b.hidden=false;b.addEventListener('click',function(){stop();step(+b.dataset.step)})});
+  ['pointerdown','wheel','touchstart','focusin'].forEach(function(t){track.addEventListener(t,stop,{passive:true})});
+  track.addEventListener('mouseenter',function(){over=1});track.addEventListener('mouseleave',function(){over=0});
+  if(!still&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(l){seen=l[l.length-1].isIntersecting},{threshold:.5}).observe(track);
+    roll=setInterval(function(){if(seen&&!over&&!d.hidden)step(1)},5000);
+  }
+}
 // sections rise in, and the numbers count up, once
 if(still||!('IntersectionObserver' in window))return;
 var io=new IntersectionObserver(function(list){list.forEach(function(x){if(!x.isIntersecting)return;io.unobserve(x.target);x.target.classList.remove('wait');
