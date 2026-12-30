@@ -140,7 +140,7 @@ footer span{color:#b9bcca;margin-right:auto}footer a{padding:.25rem 0}
 .wait{opacity:0;transform:translateY(34px)}.head,.skills,.counts,.do,.show,.jobs,.grid{transition:opacity .7s,transform .7s}
 
 /* LinkedIn posts, sliding sideways: night sky, glass cards, gold quote marks */
-.feed{overflow:hidden;box-shadow:inset 0 .6rem 0 #b8860f}.feed .head p{color:#d5d7e2}
+.feed{overflow:hidden}.feed+.hello{box-shadow:inset 0 .6rem 0 #b8860f}.feed .head p{color:#d5d7e2}
 .track{list-style:none;margin:0 0 2.2rem;padding:1.8rem .25rem .6rem;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3rem)/3);gap:1.5rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
 .track li{scroll-snap-align:start;display:flex}
 .track a{position:relative;flex:1;display:flex;flex-direction:column;background:#0c0e19b8;border:1px solid #ffffff2e;padding:2.6rem 1.6rem 1.5rem;text-decoration:none;transition:background .3s,color .3s,transform .3s,border-color .3s}
